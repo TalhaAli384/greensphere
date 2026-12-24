@@ -1,0 +1,6 @@
+includes/config.local.php
+storage/logs/*
+!storage/logs/.gitkeep
+uploads/*/*
+!uploads/*/.gitkeep
+.DS_Store

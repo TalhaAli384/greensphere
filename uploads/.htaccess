@@ -1,0 +1,8 @@
+# Uploaded files are images only and must never run as code.
+Options -Indexes -ExecCGI
+<FilesMatch "\.(?!(jpg|png)$)[^.]*$">
+  Require all denied
+</FilesMatch>
+<IfModule mod_php.c>
+  php_flag engine off
+</IfModule>
